@@ -325,3 +325,5 @@ Build output, local credentials, and editor-specific files are excluded from the
 | X | Discord webhook notification |
 
 The project demonstrates sensor acquisition, calibration, FreeRTOS tasks and queues, Wi-Fi/TLS, event generation, notification integrations, native unit tests, and a live ESP32 demonstration. The DHT11 and potentiometer are hardware substitutions; the moisture percentage is not a direct soil-water measurement.
+
+---
