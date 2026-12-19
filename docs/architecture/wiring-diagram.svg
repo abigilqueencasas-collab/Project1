@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="820" viewBox="0 0 1360 820" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">ESP32, DHT11, and potentiometer wiring guide</title>
+<desc id="desc">A generic ESP32 development board pin guide with exact connections for a DHT11 on GPIO13 and a potentiometer wiper on GPIO34. Both devices share 3V3 and ground.</desc>
+<defs>
+  <style>
+    .bg{fill:#f2f6f3}.card{fill:#fff;stroke:#d5e0da;stroke-width:1.5}
+    .title{font-size:31px;font-weight:700;fill:#183b32}.subtitle{font-size:16px;fill:#527166}
+    .heading{font-size:17px;font-weight:700;letter-spacing:.7px;fill:#183b32}
+    .body{font-size:15px;fill:#27483e}.small{font-size:13px;fill:#5c766c}
+    .rowlabel{font-size:14px;font-weight:600;fill:#27483e}.pin{font-size:14px;font-weight:700;fill:#183b32}
+    .pcb{fill:#24664e;stroke:#174b39;stroke-width:2}.metal{fill:#dce4e3;stroke:#a9b9b5;stroke-width:1.5}
+    .gold{fill:#d7aa52}.wire{fill:none;stroke-width:4;stroke-linecap:round}
+    .power{stroke:#dd5747}.data{stroke:#dda933}.adc{stroke:#3478cc}.ground{stroke:#40504d}
+  </style>
+</defs>
+<rect class="bg" width="1360" height="820"/>
+
+<text x="64" y="62" class="title">ESP32 SENSOR WIRING</text>
+<text x="64" y="92" class="subtitle">ESP32 development board · DHT11 · potentiometer soil-moisture estimate</text>
+<rect x="1137" y="45" width="160" height="36" rx="18" fill="#e0eee6"/>
+<text x="1217" y="68" text-anchor="middle" class="small" font-weight="700">PIN MAP</text>
+
+<!-- Board card -->
+<rect x="64" y="132" width="410" height="570" rx="18" class="card"/>
+<text x="92" y="174" class="heading">ESP32 BOARD</text>
+<text x="92" y="198" class="small">Generic board view · locate the printed pin labels</text>
+
+<!-- Generic ESP32 development board -->
+<rect x="145" y="252" width="246" height="322" rx="20" class="pcb"/>
+<rect x="226" y="225" width="84" height="36" rx="6" fill="#b6c5c1" stroke="#718783" stroke-width="1.5"/>
+<rect x="240" y="235" width="56" height="16" rx="3" fill="#536b65"/>
+<text x="268" y="247" text-anchor="middle" font-size="9" font-weight="700" fill="#d9e4e0">USB</text>
+
+<!-- Header pins, intentionally generic rather than a board-specific pin order -->
+<g fill="#d6ae5e" stroke="#966f2b" stroke-width=".8">
+  <circle cx="156" cy="292" r="5"/><circle cx="156" cy="318" r="5"/><circle cx="156" cy="344" r="5"/><circle cx="156" cy="370" r="5"/><circle cx="156" cy="396" r="5"/><circle cx="156" cy="422" r="5"/><circle cx="156" cy="448" r="5"/><circle cx="156" cy="474" r="5"/><circle cx="156" cy="500" r="5"/><circle cx="156" cy="526" r="5"/><circle cx="156" cy="552" r="5"/>
+  <circle cx="380" cy="292" r="5"/><circle cx="380" cy="318" r="5"/><circle cx="380" cy="344" r="5"/><circle cx="380" cy="370" r="5"/><circle cx="380" cy="396" r="5"/><circle cx="380" cy="422" r="5"/><circle cx="380" cy="448" r="5"/><circle cx="380" cy="474" r="5"/><circle cx="380" cy="500" r="5"/><circle cx="380" cy="526" r="5"/><circle cx="380" cy="552" r="5"/>
+</g>
+<rect x="193" y="337" width="150" height="104" rx="10" class="metal"/>
+<rect x="207" y="352" width="122" height="72" rx="5" fill="#b8c7c4" stroke="#91a5a0"/>
+<text x="268" y="393" text-anchor="middle" font-size="22" font-weight="700" fill="#183b32">ESP32</text>
+<text x="268" y="462" text-anchor="middle" class="small">Development board</text>
+<rect x="205" y="485" width="126" height="34" rx="8" fill="#174b39"/>
+<text x="268" y="507" text-anchor="middle" font-size="12" font-weight="700" fill="#dcebe4">Wi-Fi · ADC · GPIO</text>
+
+<text x="92" y="613" class="heading" font-size="14">PINS USED</text>
+<g>
+  <rect x="92" y="630" width="78" height="34" rx="8" fill="#fde9e6"/><text x="131" y="652" text-anchor="middle" class="pin">3V3</text>
+  <rect x="178" y="630" width="78" height="34" rx="8" fill="#fff3d6"/><text x="217" y="652" text-anchor="middle" class="pin">GPIO13</text>
+  <rect x="264" y="630" width="78" height="34" rx="8" fill="#e7f0fd"/><text x="303" y="652" text-anchor="middle" class="pin">GPIO34</text>
+  <rect x="350" y="630" width="78" height="34" rx="8" fill="#e8ecea"/><text x="389" y="652" text-anchor="middle" class="pin">GND</text>
+</g>
+
+<!-- Connection map -->
+<rect x="504" y="132" width="793" height="570" rx="18" class="card"/>
+<text x="536" y="174" class="heading">CONNECTION MAP</text>
+<text x="536" y="198" class="small">Connect by the labels below; board pin positions vary by model.</text>
+
+<!-- DHT11 section -->
+<rect x="530" y="220" width="741" height="208" rx="14" fill="#f7faf8" stroke="#e0e9e4"/>
+<text x="554" y="253" class="heading">DHT11</text>
+<text x="554" y="276" class="small">Air temperature + humidity</text>
+<!-- DHT11 recognizable sensor/module icon -->
+<rect x="565" y="298" width="96" height="90" rx="12" fill="#4b9bd5" stroke="#2777b4" stroke-width="1.5"/>
+<g stroke="#d9efff" stroke-width="3" stroke-linecap="round">
+  <line x1="583" y1="316" x2="643" y2="316"/><line x1="583" y1="332" x2="643" y2="332"/><line x1="583" y1="348" x2="643" y2="348"/><line x1="583" y1="364" x2="643" y2="364"/>
+</g>
+<text x="686" y="293" class="small" font-weight="700">SENSOR TERMINAL</text>
+<text x="1093" y="293" class="small" font-weight="700">ESP32 PIN</text>
+<text x="686" y="326" class="rowlabel">VCC</text>
+<path d="M752 321 H1018" class="wire power"/><circle cx="752" cy="321" r="4" fill="#dd5747"/><circle cx="1018" cy="321" r="4" fill="#dd5747"/>
+<rect x="1040" y="304" width="120" height="34" rx="8" fill="#fde9e6"/><text x="1100" y="326" text-anchor="middle" class="pin">3V3</text>
+<text x="686" y="368" class="rowlabel">DATA / S</text>
+<path d="M752 363 H1018" class="wire data"/><circle cx="752" cy="363" r="4" fill="#dda933"/><circle cx="1018" cy="363" r="4" fill="#dda933"/>
+<rect x="1040" y="346" width="120" height="34" rx="8" fill="#fff3d6"/><text x="1100" y="368" text-anchor="middle" class="pin">GPIO13</text>
+<text x="686" y="410" class="rowlabel">GND</text>
+<path d="M752 405 H1018" class="wire ground"/><circle cx="752" cy="405" r="4" fill="#40504d"/><circle cx="1018" cy="405" r="4" fill="#40504d"/>
+<rect x="1040" y="388" width="120" height="34" rx="8" fill="#e8ecea"/><text x="1100" y="410" text-anchor="middle" class="pin">GND</text>
+
+<!-- Potentiometer section -->
+<rect x="530" y="449" width="741" height="228" rx="14" fill="#f7faf8" stroke="#e0e9e4"/>
+<text x="554" y="483" class="heading">POTENTIOMETER</text>
+<text x="554" y="506" class="small">Adjustable soil-moisture input</text>
+<!-- Potentiometer body and three terminals -->
+<circle cx="611" cy="574" r="39" fill="#f4d16f" stroke="#c6972b" stroke-width="2"/>
+<circle cx="611" cy="574" r="12" fill="#c6972b"/>
+<line x1="611" y1="574" x2="635" y2="548" stroke="#815f19" stroke-width="6" stroke-linecap="round"/>
+<path d="M579 627 V640 M611 627 V640 M643 627 V640" stroke="#8d9a95" stroke-width="4" stroke-linecap="round"/>
+<text x="686" y="530" class="small" font-weight="700">POTENTIOMETER TERMINAL</text>
+<text x="1093" y="530" class="small" font-weight="700">ESP32 PIN</text>
+<text x="686" y="559" class="rowlabel">Outer terminal 1</text>
+<path d="M825 554 H1018" class="wire power"/><circle cx="825" cy="554" r="4" fill="#dd5747"/><circle cx="1018" cy="554" r="4" fill="#dd5747"/>
+<rect x="1040" y="537" width="120" height="34" rx="8" fill="#fde9e6"/><text x="1100" y="559" text-anchor="middle" class="pin">3V3</text>
+<text x="686" y="601" class="rowlabel">Wiper / centre</text>
+<path d="M825 596 H1018" class="wire adc"/><circle cx="825" cy="596" r="4" fill="#3478cc"/><circle cx="1018" cy="596" r="4" fill="#3478cc"/>
+<rect x="1040" y="579" width="190" height="34" rx="8" fill="#e7f0fd"/><text x="1135" y="601" text-anchor="middle" class="pin">GPIO34 · ADC1_CH6</text>
+<text x="686" y="643" class="rowlabel">Outer terminal 2</text>
+<path d="M825 638 H1018" class="wire ground"/><circle cx="825" cy="638" r="4" fill="#40504d"/><circle cx="1018" cy="638" r="4" fill="#40504d"/>
+<rect x="1040" y="621" width="120" height="34" rx="8" fill="#e8ecea"/><text x="1100" y="643" text-anchor="middle" class="pin">GND</text>
+
+<!-- Electrical notes -->
+<rect x="64" y="724" width="1233" height="58" rx="12" fill="#e4efe8"/>
+<circle cx="94" cy="753" r="8" fill="#24664e"/>
+<text x="116" y="759" class="body" font-weight="600">Power both devices from 3V3, connect all grounds together, and keep every ESP32 input at or below 3.3 V.</text>
+<text x="1297" y="804" text-anchor="end" class="small">Generic pin-map illustration · follow the printed labels on your ESP32 board</text>
+</svg>
